@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "schtidy"
+description = "Rearrange EAGLE and Fusion schematics without changing the circuit"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "123yoshi" }]
+keywords = ["eagle", "fusion", "schematic", "electronics", "eda"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Electronic Design Automation (EDA)",
+]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+png = ["pillow>=10.1"]
+
+[project.scripts]
+schtidy = "schtidy.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "schtidy.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
