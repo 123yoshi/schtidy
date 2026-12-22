@@ -8,9 +8,9 @@ writes `.sch` files (EAGLE XML) and needs neither EAGLE nor Fusion to run.
 
 | before | after |
 |---|---|
-| ![untidy](examples/untidy.svg) | ![tidy](examples/tidy.svg) |
+| ![untidy](https://raw.githubusercontent.com/123yoshi/schtidy/main/examples/untidy.svg) | ![tidy](https://raw.githubusercontent.com/123yoshi/schtidy/main/examples/tidy.svg) |
 
-The [plan](examples/plan.json) for this example has twelve lines, one per part.
+The [plan](https://github.com/123yoshi/schtidy/blob/main/examples/plan.json) for this example has twelve lines, one per part.
 
 ## Install
 
@@ -18,9 +18,7 @@ Python 3.11 or newer, no other packages. PNG pictures need Pillow; SVG pictures
 do not.
 
 ```
-git clone https://github.com/123yoshi/schtidy
-cd schtidy
-pip install .            # or: pip install ".[png]"
+pip install schtidy             # or: pip install "schtidy[png]"
 ```
 
 ## Use
@@ -124,8 +122,9 @@ SparkFun, with parts moved at random:
 first row have a stray wire of one net lying on another net in the original. In
 the last two rows one of these is left, and the rest have a pin that no wire got
 to after the random move. `apply` reported all of them. The largest sheets take
-about half a minute, most a few seconds. [tests/corpus.py](tests/corpus.py) runs the
-same trial on your files.
+about half a minute, most a few seconds.
+[tests/corpus.py](https://github.com/123yoshi/schtidy/blob/main/tests/corpus.py)
+runs the same trial on your files.
 
 ## Limits
 
